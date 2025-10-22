@@ -1,0 +1,177 @@
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.h-screen {
+  height: 100vh;
+}
+
+.bg-gradient-to-r {
+  background: linear-gradient(135deg, #2811f0, #ffffff);
+}
+
+.bg-white {
+  background-color: #ffffff;
+}
+
+.p-8 {
+  padding: 2rem;
+}
+
+.rounded-2xl {
+  border-radius: 1rem;
+}
+
+.shadow-2xl {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.w-96 {
+  width: 24rem;
+}
+
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 1.5rem;
+}
+
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+
+.font-extrabold {
+  font-weight: 800;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-gray-500 {
+  color: #6b7280;
+}
+
+.space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 0.5rem;
+}
+
+.block {
+  display: block;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.text-gray-700 {
+  color: #374151;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.p-3 {
+  padding: 0.75rem;
+}
+
+.border {
+  border: 1px solid #d1d5db;
+}
+
+.rounded-xl {
+  border-radius: 0.75rem;
+}
+
+.focus\:ring-2:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.focus\:ring-blue-500:focus {
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.focus\:outline-none:focus {
+  outline: none;
+}
+
+.text-white {
+  color: #ffffff;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.transition {
+  transition-property: all;
+}
+
+.duration-200 {
+  transition-duration: 200ms;
+}
+
+.hover\:scale-105:hover {
+  transform: scale(1.05);
+}
+
+.text-blue-600 {
+  color: #2563eb;
+}
+
+.hover\:underline:hover {
+  text-decoration: underline;
+}
+
+form .input-field {
+  padding: 0 2rem 0 0;
+  margin: 0 auto;
+  display: block;
+}
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.verification-container {
+  padding: 1.25rem;
+  display: flex;
+  gap: 2.5rem;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 0%;
+}
+.verification-input {
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  text-align: center;
+  font-size: 1.125rem;
+  outline: none;
+  transition: box-shadow 0.2s;
+}
+.verification-input:hover {
+  box-shadow: 0 0 0 2px #3b82f6;
+  outline: none;
+}
+.verification-input:focus {
+  box-shadow: 0 0 0 2px #3b82f6;
+  outline: none;
+}
